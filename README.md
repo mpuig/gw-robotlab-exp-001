@@ -1,5 +1,7 @@
 # Robot Lab · EXP-001
 
+Two simulated grippers finish at exactly the same time. Watch the orange block in [The robot said it was done.](https://gravityworks.cc/research/the-robot-said-it-was-done/)
+
 ## Five minutes to a first pick
 
 From this checkout, install [uv](https://docs.astral.sh/uv/), then:
@@ -15,9 +17,9 @@ Open `runs/first-pick/report.md` and compare frames 000000, 001200 and 004000 in
 `episodes/S001/nominal/frames/`. Each run needs a **new** path. A missed pick is a valid outcome.
 The CLI also works as `uv run python -m robot_lab`. Use the editable installation from this
 checkout: default assets are resolved relative to the package source. Python 3.12, CPU physics,
-no CUDA. All results are local. [Práctica en español](docs/learning-guide.es.md).
+no CUDA. All results are local.
 
-[Technical notes](docs/exp001.md) · [Experiment report](docs/evidence/report.md) · [Paired results](docs/evidence/pairs.csv)
+[One-hour learning guide](docs/learning-guide.md) · [Technical notes](docs/exp001.md) · [Experiment report](docs/evidence/report.md) · [Paired results](docs/evidence/pairs.csv)
 
 ## Watch it move
 
