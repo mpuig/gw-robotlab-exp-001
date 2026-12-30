@@ -1,0 +1,133 @@
+{
+  "run_id": "exp001-v1",
+  "suite": "official",
+  "official": true,
+  "render": true,
+  "totals": {
+    "planned": 200,
+    "started": 200,
+    "valid": 200,
+    "invalid": 0
+  },
+  "controllers": {
+    "nominal": {
+      "planned": 100,
+      "started": 100,
+      "valid": 100,
+      "invalid": 0,
+      "cells": {
+        "completed_delivered": 42,
+        "completed_missed": 58,
+        "incomplete_delivered": 0,
+        "incomplete_missed": 0
+      },
+      "motion": 100,
+      "motion_rate": 1.0,
+      "delivery": 42,
+      "delivery_rate": 0.42,
+      "miss_given_motion": 0.58,
+      "completed_missed_rate": 0.58,
+      "incomplete_delivered_rate": 0.0,
+      "xor": 58,
+      "xor_rate": 0.58,
+      "motion_timeout": 0,
+      "delivery_timeout": 58,
+      "both_timeouts": 0,
+      "inside_at_deadline": 42,
+      "exited_after_verification": 0,
+      "delivery_time": {
+        "n": 42,
+        "median_s": 5.266,
+        "p95_s": 5.266
+      }
+    },
+    "wide": {
+      "planned": 100,
+      "started": 100,
+      "valid": 100,
+      "invalid": 0,
+      "cells": {
+        "completed_delivered": 73,
+        "completed_missed": 27,
+        "incomplete_delivered": 0,
+        "incomplete_missed": 0
+      },
+      "motion": 100,
+      "motion_rate": 1.0,
+      "delivery": 73,
+      "delivery_rate": 0.73,
+      "miss_given_motion": 0.27,
+      "completed_missed_rate": 0.27,
+      "incomplete_delivered_rate": 0.0,
+      "xor": 27,
+      "xor_rate": 0.27,
+      "motion_timeout": 0,
+      "delivery_timeout": 27,
+      "both_timeouts": 0,
+      "inside_at_deadline": 73,
+      "exited_after_verification": 0,
+      "delivery_time": {
+        "n": 73,
+        "median_s": 5.234,
+        "p95_s": 5.234
+      }
+    }
+  },
+  "paired": {
+    "n": 100,
+    "both": 42,
+    "nominal_only": 0,
+    "wide_only": 31,
+    "neither": 27,
+    "delta_pp": 31.0,
+    "gained": [
+      "S014",
+      "S015",
+      "S016",
+      "S017",
+      "S018",
+      "S019",
+      "S020",
+      "S021",
+      "S022",
+      "S023",
+      "S024",
+      "S025",
+      "S026",
+      "S027",
+      "S028",
+      "S029",
+      "S072",
+      "S073",
+      "S074",
+      "S075",
+      "S076",
+      "S077",
+      "S078",
+      "S079",
+      "S080",
+      "S081",
+      "S082",
+      "S083",
+      "S084",
+      "S085",
+      "S086"
+    ],
+    "lost": [],
+    "nominal_time": {
+      "n": 42,
+      "median_s": 5.266,
+      "p95_s": 5.266
+    },
+    "wide_time": {
+      "n": 42,
+      "median_s": 5.234,
+      "p95_s": 5.234
+    },
+    "delta_time": {
+      "n": 42,
+      "median_s": -0.03200000000000003,
+      "p95_s": -0.03000000000000025
+    }
+  }
+}

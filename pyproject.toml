@@ -1,0 +1,21 @@
+[project]
+name = "robot-lab"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = ["mujoco>=3.4,<4", "numpy>=2", "pillow>=11"]
+
+[project.scripts]
+robot-lab = "robot_lab.cli:main"
+
+[dependency-groups]
+dev = ["pytest", "ruff"]
+
+[build-system]
+requires = ["uv_build>=0.9,<0.12"]
+build-backend = "uv_build"
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "B"]
