@@ -1,6 +1,6 @@
 # Robot Lab · EXP-001
 
-Two simulated grippers finish at exactly the same time. Watch the orange block in [The robot said it was done.](https://gravityworks.cc/research/the-robot-said-it-was-done/)
+Two simulated grippers finish at exactly the same time. Watch the orange block in [The robot said it was done.](https://gravityworks.cc/essays/the-robot-said-it-was-done/)
 
 ## Five minutes to a first pick
 
